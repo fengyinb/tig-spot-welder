@@ -1,0 +1,9 @@
+# PlatformIO build output and editor state
+.pio/
+.vscode/
+
+# Board vendor's LCD archive (98 MB): too large for the repo
+doc/ST7789.zip
+
+# Claude Code local settings
+.claude/settings.local.json
